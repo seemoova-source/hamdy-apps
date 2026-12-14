@@ -378,13 +378,12 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
   var BOT='https://t.me/HamdiAppsbot?text=';
   var form=document.getElementById('sugForm');
   var err=document.getElementById('sugErr');
+  var NL=String.fromCharCode(10);
   function build(){
     var name=document.getElementById('sugName').value.trim();
     var text=document.getElementById('sugText').value.trim();
     if(!text) return null;
-    return (name ? ('اقتراح على صفحة البرامج من: '+name+'
-'+text) : ('اقتراح على صفحة البرامج:
-'+text));
+    return name ? ('اقتراح على صفحة البرامج من: '+name+NL+text) : ('اقتراح على صفحة البرامج:'+NL+text);
   }
   function say(msg,color){ err.style.color=color||'#e08a7a'; err.textContent=msg; }
   form.addEventListener('submit',function(e){
