@@ -83,6 +83,24 @@ h2.sec span{color:var(--gold);font-size:13px;font-weight:400;display:block;margi
 .glyph.small{width:34px;height:34px;stroke-width:5;flex:0 0 auto;margin-top:4px;filter:none}
 .scard h3{margin:0;font-size:16px;color:#fdf6e3}
 .scard p{margin:6px 0 0;font-size:13px;color:#b7b1a5;line-height:1.8}
+.suggest{margin-top:56px;background:linear-gradient(180deg,#12130f,#0b0c0f);border:1px solid var(--line);
+  border-radius:20px;padding:26px 22px;box-shadow:0 30px 60px -40px #000}
+.suggest h2{margin:0 0 6px;font-size:20px;color:#fdf6e3}
+.suggest p.hint{color:var(--dim);font-size:13.5px;margin:0 0 18px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12.5px;color:var(--gold);margin-bottom:6px}
+.field input,.field textarea{width:100%;background:#0a0b0e;border:1px solid rgba(212,175,55,.22);border-radius:12px;
+  color:var(--txt);padding:11px 13px;font-size:14px;font-family:inherit;outline:none;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:rgba(212,175,55,.6);box-shadow:0 0 0 3px rgba(212,175,55,.08)}
+.field textarea{min-height:110px}
+.send{width:100%;border:0;border-radius:13px;padding:13px;font-size:15px;font-weight:700;font-family:inherit;
+  color:#17130a;background:linear-gradient(180deg,#f8e9b6,var(--gold) 55%,#b8912b);cursor:pointer;transition:.18s}
+.send:hover{filter:brightness(1.06)}
+.copybtn{width:100%;margin-top:9px;border:1px solid rgba(212,175,55,.3);background:rgba(212,175,55,.05);
+  color:var(--gold2);border-radius:12px;padding:11px;font-size:13.5px;font-family:inherit;cursor:pointer}
+.copybtn:hover{background:rgba(212,175,55,.12)}
+.note{font-size:12.5px;color:var(--dim);margin:10px 0 0;text-align:center}
+.err{color:#e08a7a;font-size:12.5px;margin:8px 0 0;text-align:center;min-height:18px}
 footer{text-align:center;padding:46px 0 10px;color:var(--dim);font-size:13px}
 footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
 .tip{max-width:640px;margin:18px auto 0;font-size:12px;color:#7f7a70;text-align:center;line-height:1.9}
@@ -313,6 +331,25 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
   </div>
 
 
+
+  <section class="suggest" id="suggest">
+    <h2>عندك اقتراح أو عايز حاجة جديدة؟</h2>
+    <p class="hint">اكتب اقتراحك هنا، والزرار هيفتح تيليجرام والرسالة جاهزة تبعت.</p>
+    <form id="sugForm" novalidate>
+      <div class="field">
+        <label for="sugName">اسمك (اختياري)</label>
+        <input id="sugName" type="text" autocomplete="name" placeholder="اكتب اسمك لو تحب">
+      </div>
+      <div class="field">
+        <label for="sugText">الاقتراح</label>
+        <textarea id="sugText" placeholder="اكتب اقتراحك هنا…"></textarea>
+      </div>
+      <button class="send" type="submit">ابعت الاقتراح</button>
+      <button class="copybtn" type="button" id="sugCopy">انسخ الاقتراح (لو مش عندك تيليجرام)</button>
+      <p class="err" id="sugErr" role="status"></p>
+      <p class="note">هيفتح تيليجرام والرسالة جاهزة — دوس إرسال.</p>
+    </form>
+  </section>
   <footer>
     <div class="sig">حمدي خالد</div>
     <div class="tip">لو نسخة الأندرويد رفضت تتثبت فوق القديمة، شيل النسخة القديمة الأول وبعدين نزّل الجديدة.</div>
@@ -337,6 +374,36 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
   });});
   if(search){ search.addEventListener('input',apply); }
 
+
+  var BOT='https://t.me/HamdiAppsbot?text=';
+  var form=document.getElementById('sugForm');
+  var err=document.getElementById('sugErr');
+  function build(){
+    var name=document.getElementById('sugName').value.trim();
+    var text=document.getElementById('sugText').value.trim();
+    if(!text) return null;
+    return (name ? ('اقتراح على صفحة البرامج من: '+name+'
+'+text) : ('اقتراح على صفحة البرامج:
+'+text));
+  }
+  function say(msg,color){ err.style.color=color||'#e08a7a'; err.textContent=msg; }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var msg=build();
+    if(!msg){ say('اكتب اقتراحك الأول وبعدين ابعت.'); return; }
+    var url=BOT+encodeURIComponent(msg);
+    say('بنفتح تيليجرام…','#8fbf8f');
+    var w=window.open(url,'_blank');
+    if(!w){ window.location.href=url; }
+  });
+  document.getElementById('sugCopy').addEventListener('click',function(){
+    var msg=build();
+    if(!msg){ say('اكتب اقتراحك الأول وبعدين انسخ.'); return; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(msg).then(function(){ say('اتنسخ. الصقه في تيليجرام على @HamdiAppsbot.','#8fbf8f'); },
+        function(){ say('مقدرتش أنسخ تلقائيًا — علّم على النص وانسخه بإيدك.'); });
+    } else { say('مقدرتش أنسخ تلقائيًا — علّم على النص وانسخه بإيدك.'); }
+  });
 })();
 </script>
 </body>
