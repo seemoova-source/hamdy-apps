@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seemoova-source.github.io/hamdy-apps/sitemap.xml
