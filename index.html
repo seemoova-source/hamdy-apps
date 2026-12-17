@@ -151,6 +151,51 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
   .qrbox{width:min(78vw,290px)}
   .qbtn{width:38px;height:38px}
 }
+/* ===== إزاي تركّب البرنامج ===== */
+.helpbar{display:flex;justify-content:center;margin:16px 0 0}
+.helpjump{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(212,175,55,.45);
+  background:rgba(212,175,55,.07);color:var(--gold2);border-radius:999px;padding:9px 18px;
+  font-size:13.5px;font-family:inherit;font-weight:600;line-height:1.4;transition:.18s;
+  -webkit-tap-highlight-color:transparent}
+.helpjump:hover,.helpjump:focus-visible{background:rgba(212,175,55,.16);border-color:rgba(212,175,55,.7);outline:none}
+.helpjump:focus-visible{box-shadow:0 0 0 3px rgba(212,175,55,.18)}
+.helpjump svg{width:15px;height:15px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.install{margin-top:56px;background:linear-gradient(180deg,#12130f,#0b0c0f);border:1px solid var(--line);
+  border-radius:20px;padding:26px 22px;box-shadow:0 30px 60px -40px #000;scroll-margin-top:18px}
+.install .ihead{display:flex;align-items:center;gap:12px}
+.install .ihead h2{margin:0;font-size:20px;color:#fdf6e3}
+.install .ihead .iglyph{width:34px;height:34px;flex:0 0 auto;fill:none;stroke:var(--gold);stroke-width:3.4;
+  stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(212,175,55,.3))}
+.install p.hint{color:var(--dim);font-size:13.5px;margin:8px 0 18px}
+.isteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.istep{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px}
+.istep h3{margin:0 0 12px;font-size:16px;color:#fdf6e3;display:flex;align-items:center;gap:9px;line-height:1.5}
+.istep h3 svg{width:19px;height:19px;flex:0 0 auto;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.istep ol{margin:0;padding:0;list-style:none;counter-reset:step}
+.istep ol li{counter-increment:step;position:relative;padding-inline-start:34px;margin-bottom:11px;
+  font-size:13.6px;color:#c3bdb1;line-height:1.85;overflow-wrap:break-word}
+.istep ol li:last-child{margin-bottom:0}
+.istep ol li:before{content:counter(step);position:absolute;inset-inline-start:0;top:4px;width:24px;height:24px;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700;
+  color:#17130a;background:linear-gradient(180deg,#f6e6ae,var(--gold) 55%,#b8912b);
+  box-shadow:0 0 0 1px rgba(212,175,55,.45)}
+.istep b{color:#f3e2a4;font-weight:700}
+.inotes{display:grid;gap:12px;margin-top:14px}
+.inote{display:flex;gap:11px;align-items:flex-start;background:rgba(212,175,55,.05);
+  border:1px solid rgba(212,175,55,.22);border-radius:14px;padding:13px 15px}
+.inote svg{width:18px;height:18px;flex:0 0 auto;margin-top:4px;fill:none;stroke:var(--gold2);
+  stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.inote p{margin:0;font-size:13.4px;color:#c3bdb1;line-height:1.85}
+.inote p b{color:#f3e2a4}
+@media (max-width:520px){
+  .install{padding:20px 15px;margin-top:44px}
+  .isteps{grid-template-columns:1fr}
+  .istep{padding:14px 13px 12px}
+  .istep ol li{font-size:13.4px;padding-inline-start:31px}
+  .inote{padding:12px 13px}
+  .helpjump{font-size:13px;padding:8px 15px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
@@ -167,6 +212,7 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
       <button class="filter" data-f="web">ويب</button>
       <input id="q" class="search" type="search" placeholder="دوّر على برنامج…" aria-label="بحث">
     </div>
+    <div class="helpbar"><a class="helpjump" href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v13"/><path d="M6 11l6 6 6-6"/><path d="M5 20h14"/></svg><span>محتاج مساعدة في التركيب؟</span></a></div>
   </header>
 
   <main class="grid">
@@ -433,6 +479,36 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
       <p class="err" id="sugErr" role="status"></p>
       <p class="note">هيفتح تيليجرام والرسالة جاهزة — دوس إرسال.</p>
     </form>
+  </section>
+
+  <section class="install" id="install" aria-labelledby="installTitle">
+    <div class="ihead">
+      <svg class="iglyph" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 16v44"/><path d="M32 42l18 18 18-18"/><path d="M24 78h52"/></svg>
+      <h2 id="installTitle">إزاي تركّب البرنامج</h2>
+    </div>
+    <p class="hint">خطوات قصيرة على الأندرويد والويندوز. البرامج مش من متجر، فالنظام بيسأل مرة واحدة بس وخلاص.</p>
+    <div class="isteps">
+      <div class="istep">
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 18h.01"/></svg>أندرويد (ملف APK)</h3>
+        <ol>
+          <li>نزّل ملف <b>APK</b> من زرار «تحميل أندرويد» اللي تحت البرنامج.</li>
+          <li>افتح الملف من <b>الإشعار</b> اللي بيظهر فوق، أو من مجلد <b>التنزيلات</b> في تليفونك.</li>
+          <li>لو ظهرت رسالة «تثبيت التطبيقات غير المعروفة»، دوس <b>سماح</b> أو <b>تثبيت</b>. وبعدها التطبيق هتلاقيه على الشاشة.</li>
+        </ol>
+      </div>
+      <div class="istep">
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 20h8M12 17v3"/></svg>ويندوز (ملف ZIP أو EXE)</h3>
+        <ol>
+          <li>نزّل ملف <b>ZIP</b> من زرار «تحميل ويندوز».</li>
+          <li>دوس عليه بزر يمين واختار <b>Extract All</b>، وبعد ما يفك الضغط افتح المجلد وشغّل ملف <b>exe</b> اللي جوّه.</li>
+          <li>ولو الملف نزل <b>exe</b> على طول، دوس عليه. ولو سمارت سكرين وقفه دوس <b>More info</b> وبعدها <b>Run anyway</b>.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="inotes">
+      <div class="inote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><p><b>كروم أو إيدج بيقول «الملف غير آمن» أو «ملف غير معروف»؟</b> ده طبيعي، لأن الملف مش من متجر. التحميل بيكمّل من قائمة التنزيلات (Ctrl+J) ودوس «احتفظ بالملف».</p></div>
+      <div class="inote"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><p><b>لو التطبيق طلب صلاحية</b> (كاميرا، مايك، إشعارات): بيطلبها أول مرة بس، دوس «سماح» وخلاص.</p></div>
+    </div>
   </section>
   <footer>
     <div class="sig">حمدي خالد</div>
