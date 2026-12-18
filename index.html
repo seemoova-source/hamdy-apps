@@ -215,6 +215,19 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
   .helpjump{font-size:13px;padding:8px 15px}
 }
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+  /* ===== آخر الروايات ===== */
+  .latest{max-width:1100px;margin:30px auto 0;padding:0 18px}
+  .latest h2{font-size:20px;color:var(--gold2);margin:0 0 4px;font-weight:600}
+  .latest-sub{color:var(--dim);font-size:13px;margin:0 0 14px}
+  .latest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .lcard{display:block;text-decoration:none;color:var(--txt);border:1px solid var(--line);border-radius:14px;
+    padding:14px 15px;background:linear-gradient(180deg,#12131a,#0b0c11);transition:border-color .18s ease,transform .18s ease}
+  .lcard:hover{border-color:rgba(212,175,55,.42);transform:translateY(-2px)}
+  .lt{display:block;color:var(--gold2);font-weight:600;font-size:15px;line-height:1.6}
+  .ld{display:block;color:var(--dim);font-size:13px;margin-top:6px;line-height:1.7}
+  .latest-all{display:inline-block;margin-top:12px;color:var(--gold);font-size:13px;text-decoration:none;border-bottom:1px solid rgba(212,175,55,.35)}
+  @media (max-width:720px){.latest-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -450,6 +463,14 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
       </div>
     </article>
   </main>
+
+  <section class="latest" id="latest" aria-labelledby="latestTitle" hidden>
+    <h2 id="latestTitle">آخر الروايات</h2>
+    <p class="latest-sub">أحدث اللي نزل على موقع رواية الـ٧ فصول</p>
+    <div class="latest-grid" id="latestGrid"></div>
+    <a class="latest-all" href="https://seemoova-source.github.io/seven-chapters/" target="_blank" rel="noopener">كل الروايات على الموقع ←</a>
+  </section>
+
 
   <h2 class="sec">مواقع على الويب <span>بتفتح من المتصفح على طول من غير تحميل</span></h2>
   <div class="sgrid">
@@ -805,6 +826,34 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
 })();
 
 </script>
-<script src="./sarab-release.js" defer></script>
+<script src="./sarab-release.js" defer>
+
+</script>
+
+<script>
+  /* آخر الروايات من فيد موقع الـ٧ فصول */
+  (function () {
+    var box = document.getElementById('latest');
+    var grid = document.getElementById('latestGrid');
+    if (!box || !grid || !window.fetch) return;
+    fetch('https://seemoova-source.github.io/seven-chapters/feed.xml')
+      .then(function (r) { if (!r.ok) throw new Error('feed ' + r.status); return r.text(); })
+      .then(function (xml) {
+        var doc = new DOMParser().parseFromString(xml, 'application/xml');
+        var items = [].slice.call(doc.querySelectorAll('item')).slice(0, 3);
+        if (!items.length) return;
+        grid.innerHTML = items.map(function (it) {
+          var t = (it.querySelector('title') || {}).textContent || '';
+          var l = (it.querySelector('link') || {}).textContent || '';
+          var d = (it.querySelector('description') || {}).textContent || '';
+          return '<a class="lcard" href="' + l.replace(/"/g, '&quot;') + '" target="_blank" rel="noopener">' +
+            '<span class="lt">' + t.replace(/[<>&]/g, '') + '</span>' +
+            '<span class="ld">' + d.replace(/[<>&]/g, '') + '</span></a>';
+        }).join('');
+        box.hidden = false;
+      })
+      .catch(function () {});
+  })();
+</script>
 </body>
 </html>
