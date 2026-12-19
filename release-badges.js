@@ -1,0 +1,94 @@
+/* شارة «آخر إصدار» — بتقارن الوسم اللي على الصفحة بآخر الإصدارات المسجّلة
+   في releases.json (بيتولّد بأداة tools/refresh-releases.mjs، مش من متصفح الزائر
+   عشان GitHub API ليه حد ٦٠ طلب/ساعة لكل IP). لو فيه أحدث، بتقول عليه صريح. */
+(function () {
+  'use strict';
+  var DL = /^https:\/\/github\.com\/(seemoova-source\/[A-Za-z0-9._-]+)\/releases\/download\/([^\/]+)\//;
+
+  function ver(tag) {
+    var m = String(tag || '').match(/(\d+(?:\.\d+)*)/);
+    return m ? m[1].split('.').map(Number) : null;
+  }
+  function family(tag) {
+    return String(tag || '').replace(/\d+(?:\.\d+)*.*$/, '');
+  }
+  function cmp(a, b) {
+    var n = Math.max(a.length, b.length);
+    for (var i = 0; i < n; i++) {
+      var x = a[i] || 0, y = b[i] || 0;
+      if (x !== y) return x > y ? 1 : -1;
+    }
+    return 0;
+  }
+  function safe(s) {
+    return String(s == null ? '' : s).replace(/[<>&"]/g, '');
+  }
+
+  var byRepo = {};
+  Array.prototype.forEach.call(document.querySelectorAll('a[href*="/releases/download/"]'), function (a) {
+    var m = DL.exec(a.href || a.getAttribute('href') || '');
+    if (!m) return;
+    var card = a.closest ? a.closest('article') : null;
+    if (!card) return;
+    var repo = m[1], tag = decodeURIComponent(m[2]);
+    byRepo[repo] = byRepo[repo] || { cards: [], tags: {} };
+    if (byRepo[repo].cards.indexOf(card) === -1) byRepo[repo].cards.push(card);
+    byRepo[repo].tags[tag] = 1;
+  });
+  if (!Object.keys(byRepo).length) return;
+
+  fetch('releases.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) {
+      if (!data || !data.repos) return;
+      Object.keys(byRepo).forEach(function (repo) {
+        var list = data.repos[repo];
+        if (!list || !list.length) return;
+        var info = byRepo[repo];
+        var tags = Object.keys(info.tags);
+
+        /* نجمع إصدارات الصفحة حسب «عائلة» الوسم (museum-v، rawi-valley-v…)
+           ونقارن كل عائلة بأحدث إصدار ليها، مش كل وسم لوحده. */
+        var fams = {};
+        tags.forEach(function (tag) {
+          var f = family(tag), v = ver(tag);
+          if (!v) return;
+          if (!fams[f] || cmp(v, fams[f]) > 0) fams[f] = v;
+        });
+
+        var newer = null, newest = null;
+        Object.keys(fams).forEach(function (f) {
+          var latest = null;
+          for (var i = 0; i < list.length; i++) {
+            var rel = list[i];
+            if (family(rel.tag) !== f) continue;
+            var rv = ver(rel.tag);
+            if (!rv) continue;
+            latest = { v: rv, tag: rel.tag, url: rel.url, at: rel.at };
+            break;
+          }
+          if (!latest) return;
+          if (!newest || cmp(latest.v, newest.v) > 0) newest = latest;
+          if (cmp(latest.v, fams[f]) > 0 && (!newer || cmp(latest.v, newer.v) > 0)) newer = latest;
+        });
+        if (!newest) return;
+
+        info.cards.forEach(function (card) {
+          if (card.querySelector('.rel-note')) return;
+          var titles = card.querySelector('.titles');
+          var el = document.createElement('span');
+          el.className = 'sub rel-note' + (newer ? ' rel-new' : '');
+          if (newer) {
+            el.innerHTML = 'فيه إصدار أحدث على GitHub: <a href="' + safe(newer.url) +
+              '" rel="noopener" dir="ltr">' + safe(newer.tag) + '</a>';
+          } else {
+            el.textContent = 'آخر إصدار على GitHub: ' + newest.tag;
+            el.setAttribute('dir', 'auto');
+          }
+          if (titles && titles.parentNode) titles.insertAdjacentElement('afterend', el);
+          else (card.querySelector('.body') || card).appendChild(el);
+        });
+      });
+    })
+    .catch(function () {});
+})();

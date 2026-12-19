@@ -1,0 +1,469 @@
+{
+  "updated_at": "2026-12-19T10:14:34.040Z",
+  "repos": {
+    "seemoova-source/diwan-rawi": [
+      {
+        "tag": "v1.1",
+        "at": "2026-12-10T19:42:00Z",
+        "url": "https://github.com/seemoova-source/diwan-rawi/releases/tag/v1.1"
+      },
+      {
+        "tag": "v1.0",
+        "at": "2026-12-03T14:46:02Z",
+        "url": "https://github.com/seemoova-source/diwan-rawi/releases/tag/v1.0"
+      }
+    ],
+    "seemoova-source/maqam-al-harf": [
+      {
+        "tag": "v1.0.14",
+        "at": "2026-12-19T05:50:22Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.14"
+      },
+      {
+        "tag": "v1.0.13",
+        "at": "2026-12-18T13:36:14Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.13"
+      },
+      {
+        "tag": "v1.0.12",
+        "at": "2026-12-18T13:12:33Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.12"
+      },
+      {
+        "tag": "v1.0.11",
+        "at": "2026-12-18T12:19:18Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.11"
+      },
+      {
+        "tag": "v1.0.10",
+        "at": "2026-12-18T11:54:17Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.10"
+      },
+      {
+        "tag": "v1.0.9",
+        "at": "2026-12-18T10:55:30Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.9"
+      },
+      {
+        "tag": "v1.0.8",
+        "at": "2026-12-18T10:37:43Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.8"
+      },
+      {
+        "tag": "v1.0.7",
+        "at": "2026-12-18T10:00:01Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.7"
+      },
+      {
+        "tag": "v1.0.6",
+        "at": "2026-12-18T09:46:20Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.6"
+      },
+      {
+        "tag": "v1.0.5",
+        "at": "2026-12-18T08:26:33Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.5"
+      },
+      {
+        "tag": "v1.0.3",
+        "at": "2026-12-18T08:07:47Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.3"
+      },
+      {
+        "tag": "v1.0.2",
+        "at": "2026-12-18T07:35:00Z",
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.2"
+      }
+    ],
+    "seemoova-source/nasij-al-huroof": [
+      {
+        "tag": "v1.0",
+        "at": "2026-12-18T07:14:57Z",
+        "url": "https://github.com/seemoova-source/nasij-al-huroof/releases/tag/v1.0"
+      }
+    ],
+    "seemoova-source/rawi-game": [
+      {
+        "tag": "harb-al-riwayat-v1.2.0",
+        "at": "2026-12-14T12:19:16Z",
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.2.0"
+      },
+      {
+        "tag": "harb-al-riwayat-v1.1.1",
+        "at": "2026-12-13T17:11:52Z",
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.1.1"
+      },
+      {
+        "tag": "harb-al-riwayat-v1.1.0",
+        "at": "2026-12-13T05:02:46Z",
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.1.0"
+      },
+      {
+        "tag": "rawi-valley-v1.0.2",
+        "at": "2026-12-12T06:06:55Z",
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/rawi-valley-v1.0.2"
+      },
+      {
+        "tag": "rawi-valley-v1.0.1",
+        "at": "2026-12-12T05:52:35Z",
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/rawi-valley-v1.0.1"
+      },
+      {
+        "tag": "harb-al-riwayat-v1.0.3",
+        "at": "2026-12-12T09:22:25Z",
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.0.3"
+      }
+    ],
+    "seemoova-source/rawnaq": [
+      {
+        "tag": "v1.0.0-dev6",
+        "at": "2026-12-04T08:18:23Z",
+        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/v1.0.0-dev6"
+      },
+      {
+        "tag": "v1.0.0-dev5",
+        "at": "2026-12-04T07:07:12Z",
+        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/v1.0.0-dev5"
+      },
+      {
+        "tag": "models-android-1.0.0",
+        "at": "2026-12-04T11:47:53Z",
+        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/models-android-1.0.0"
+      },
+      {
+        "tag": "models-1.0.0",
+        "at": "2026-12-04T08:32:18Z",
+        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/models-1.0.0"
+      }
+    ],
+    "seemoova-source/rawnaq-anime": [
+      {
+        "tag": "v1.5.1",
+        "at": "2026-12-13T17:00:39Z",
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/v1.5.1"
+      },
+      {
+        "tag": "v1.5",
+        "at": "2026-12-13T16:58:07Z",
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/v1.5"
+      },
+      {
+        "tag": "rawnaq-anime-v1.4",
+        "at": "2026-12-13T16:55:07Z",
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.4"
+      },
+      {
+        "tag": "rawnaq-anime-v1.3.1",
+        "at": "2026-12-13T06:25:47Z",
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.3.1"
+      },
+      {
+        "tag": "rawnaq-anime-v1.3",
+        "at": "2026-12-12T19:55:33Z",
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.3"
+      },
+      {
+        "tag": "rawnaq-anime-v1.2",
+        "at": "2026-12-12T17:28:50Z",
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.2"
+      },
+      {
+        "tag": "rawnaq-anime-v1.1",
+        "at": "2026-12-12T17:12:18Z",
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.1"
+      },
+      {
+        "tag": "rawnaq-anime-v1.0",
+        "at": "2026-12-12T17:11:39Z",
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.0"
+      }
+    ],
+    "seemoova-source/rawnaq-bridge": [
+      {
+        "tag": "bridge-v2",
+        "at": "2026-12-11T15:29:08Z",
+        "url": "https://github.com/seemoova-source/rawnaq-bridge/releases/tag/bridge-v2"
+      },
+      {
+        "tag": "bridge-v1",
+        "at": "2026-12-04T05:02:50Z",
+        "url": "https://github.com/seemoova-source/rawnaq-bridge/releases/tag/bridge-v1"
+      }
+    ],
+    "seemoova-source/sarab-voice": [
+      {
+        "tag": "latest",
+        "at": "2026-12-11T13:23:39Z",
+        "url": "https://github.com/seemoova-source/sarab-voice/releases/tag/latest"
+      }
+    ],
+    "seemoova-source/siraj-3d": [
+      {
+        "tag": "v5.7.0",
+        "at": "2026-12-12T19:29:13Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.7.0"
+      },
+      {
+        "tag": "v5.6.0",
+        "at": "2026-12-12T19:15:22Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.6.0"
+      },
+      {
+        "tag": "v5.5.0",
+        "at": "2026-12-11T17:16:14Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.5.0"
+      },
+      {
+        "tag": "v5.4",
+        "at": "2026-12-10T19:37:21Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.4"
+      },
+      {
+        "tag": "v5.1",
+        "at": "2026-12-04T17:42:58Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.1"
+      },
+      {
+        "tag": "v5.0",
+        "at": "2026-12-04T14:57:44Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.0"
+      },
+      {
+        "tag": "v4.9",
+        "at": "2026-12-04T12:20:10Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.9"
+      },
+      {
+        "tag": "v4.8",
+        "at": "2026-12-04T06:27:33Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.8"
+      },
+      {
+        "tag": "v4.7",
+        "at": "2026-12-04T03:45:55Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.7"
+      },
+      {
+        "tag": "win-v26",
+        "at": "2026-12-04T17:47:19Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v26"
+      },
+      {
+        "tag": "win-v25",
+        "at": "2026-12-04T16:45:51Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v25"
+      },
+      {
+        "tag": "win-v24",
+        "at": "2026-12-04T15:32:42Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v24"
+      },
+      {
+        "tag": "win-v23",
+        "at": "2026-12-04T06:32:30Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v23"
+      },
+      {
+        "tag": "win-v22",
+        "at": "2026-12-04T03:48:57Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v22"
+      },
+      {
+        "tag": "win-v21",
+        "at": "2026-12-04T02:24:49Z",
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v21"
+      }
+    ],
+    "seemoova-source/siraj-reading": [
+      {
+        "tag": "sarrab-v1.7.91",
+        "at": "2026-12-18T06:59:46Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.91"
+      },
+      {
+        "tag": "sarrab-v1.7.90",
+        "at": "2026-12-18T06:33:21Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.90"
+      },
+      {
+        "tag": "sarrab-v1.7.89",
+        "at": "2026-12-16T12:59:50Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.89"
+      },
+      {
+        "tag": "sarrab-v1.7.88",
+        "at": "2026-12-16T12:55:42Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.88"
+      },
+      {
+        "tag": "sarrab-v1.7.87",
+        "at": "2026-12-14T20:24:22Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.87"
+      },
+      {
+        "tag": "sarrab-v1.7.86",
+        "at": "2026-12-14T20:19:48Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.86"
+      },
+      {
+        "tag": "sarrab-v1.7.85",
+        "at": "2026-12-14T19:10:32Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.85"
+      },
+      {
+        "tag": "sarrab-v1.7.84",
+        "at": "2026-12-14T19:04:47Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.84"
+      },
+      {
+        "tag": "sarrab-v1.7.83",
+        "at": "2026-12-14T18:58:35Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.83"
+      },
+      {
+        "tag": "sarrab-v1.7.82",
+        "at": "2026-12-14T18:55:20Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.82"
+      },
+      {
+        "tag": "sarrab-v1.7.81",
+        "at": "2026-12-14T18:53:15Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.81"
+      },
+      {
+        "tag": "sarrab-v1.7.80",
+        "at": "2026-12-14T18:50:47Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.80"
+      },
+      {
+        "tag": "sarrab-v1.7.79",
+        "at": "2026-12-14T18:44:34Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.79"
+      },
+      {
+        "tag": "sarrab-v1.7.78",
+        "at": "2026-12-14T18:42:12Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.78"
+      },
+      {
+        "tag": "sarrab-v1.7.77",
+        "at": "2026-12-14T18:39:53Z",
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.77"
+      }
+    ],
+    "seemoova-source/siraj-village": [
+      {
+        "tag": "v2.5.0",
+        "at": "2026-12-11T17:15:58Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.5.0"
+      },
+      {
+        "tag": "v2.4",
+        "at": "2026-12-10T19:37:20Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.4"
+      },
+      {
+        "tag": "v2.3",
+        "at": "2026-12-04T17:42:51Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.3"
+      },
+      {
+        "tag": "v2.2",
+        "at": "2026-12-04T12:20:15Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.2"
+      },
+      {
+        "tag": "v2.1",
+        "at": "2026-12-04T06:27:51Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.1"
+      },
+      {
+        "tag": "v2.0",
+        "at": "2026-12-04T02:28:06Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.0"
+      },
+      {
+        "tag": "win-v26",
+        "at": "2026-12-04T17:47:04Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v26"
+      },
+      {
+        "tag": "win-v25",
+        "at": "2026-12-04T16:45:50Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v25"
+      },
+      {
+        "tag": "win-v23",
+        "at": "2026-12-04T15:32:43Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v23"
+      },
+      {
+        "tag": "win-v22",
+        "at": "2026-12-04T06:32:46Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v22"
+      },
+      {
+        "tag": "win-v21",
+        "at": "2026-12-04T02:24:50Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v21"
+      },
+      {
+        "tag": "v1.9",
+        "at": "2026-12-04T00:24:17Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.9"
+      },
+      {
+        "tag": "v1.8",
+        "at": "2026-12-01T20:12:46Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.8"
+      },
+      {
+        "tag": "v1.7",
+        "at": "2026-12-01T20:12:28Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.7"
+      },
+      {
+        "tag": "v1.6",
+        "at": "2026-12-01T20:39:17Z",
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.6"
+      }
+    ],
+    "seemoova-source/siraj-web": [
+      {
+        "tag": "museum-v1.4.3",
+        "at": "2026-12-10T19:42:42Z",
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.3"
+      },
+      {
+        "tag": "museum-v1.4.2",
+        "at": "2026-12-09T16:46:44Z",
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.2"
+      },
+      {
+        "tag": "museum-v1.4.1",
+        "at": "2026-12-08T16:24:48Z",
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.1"
+      },
+      {
+        "tag": "museum-v1.4",
+        "at": "2026-12-07T05:51:10Z",
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4"
+      },
+      {
+        "tag": "museum-v1.3",
+        "at": "2026-12-06T11:18:53Z",
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.3"
+      },
+      {
+        "tag": "museum-v1.2",
+        "at": "2026-12-06T10:54:17Z",
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.2"
+      },
+      {
+        "tag": "museum-v1.1",
+        "at": "2026-12-06T05:10:50Z",
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.1"
+      }
+    ]
+  }
+}
