@@ -5,6 +5,21 @@
   'use strict';
   var DL = /^https:\/\/github\.com\/(seemoova-source\/[A-Za-z0-9._-]+)\/releases\/download\/([^\/]+)\//;
 
+  var AR_MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  function arNum(n) {
+    return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+  }
+  function arDate(iso) {
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return '';
+    return arNum(d.getUTCDate()) + ' ' + AR_MONTHS[d.getUTCMonth()] + ' ' + arNum(d.getUTCFullYear());
+  }
+  function daysAgo(iso) {
+    var t = new Date(iso).getTime();
+    if (isNaN(t)) return null;
+    return (Date.now() - t) / 86400000;
+  }
+
   function ver(tag) {
     var m = String(tag || '').match(/(\d+(?:\.\d+)*)/);
     return m ? m[1].split('.').map(Number) : null;
@@ -74,6 +89,20 @@
         if (!newest) return;
 
         info.cards.forEach(function (card) {
+          /* تاريخ آخر تحديث مكتوب بالإيد في الكارت — بنحدّثه من بيانات الإصدارات
+             عشان ما يقدمش (زي ما حصل مع مقام الحرف). */
+          var dateEl = card.querySelector('.update-date');
+          if (dateEl && newest.at) {
+            var txt = arDate(newest.at);
+            if (txt) dateEl.textContent = 'آخر تحديث: ' + txt;
+          }
+          if (newest.at && (daysAgo(newest.at) <= 7) && !card.querySelector('.rel-new-chip')) {
+            var chip = document.createElement('span');
+            chip.className = 'rel-new-chip';
+            chip.textContent = 'جديد';
+            var ttl = card.querySelector('.titles');
+            if (ttl) ttl.appendChild(chip);
+          }
           if (card.querySelector('.rel-note')) return;
           var titles = card.querySelector('.titles');
           var el = document.createElement('span');
