@@ -1,468 +1,556 @@
 {
-  "updated_at": "2026-12-20T05:25:32.159Z",
+  "updated_at": "2026-12-20T06:22:46.571Z",
   "repos": {
     "seemoova-source/diwan-rawi": [
       {
         "tag": "v1.1",
         "at": "2026-12-10T19:42:00Z",
-        "url": "https://github.com/seemoova-source/diwan-rawi/releases/tag/v1.1"
+        "url": "https://github.com/seemoova-source/diwan-rawi/releases/tag/v1.1",
+        "note": "v1.1: رواية «من كتبنا؟» بقى اسمها «الورقة السوداء» في خريطة الشخصيات وتحدي القراءة وقايمة رواياتك. موقّع بنفس مفتاح الإصدار — يتركّب فوق v1.0 من غير مسح."
       },
       {
         "tag": "v1.0",
         "at": "2026-12-03T14:46:02Z",
-        "url": "https://github.com/seemoova-source/diwan-rawi/releases/tag/v1.0"
+        "url": "https://github.com/seemoova-source/diwan-rawi/releases/tag/v1.0",
+        "note": "أول إصدار من ديوان الروائي: يوميات روائية + خريطة الشخصيات (11 عالمًا) + تحدي القراءة."
       }
     ],
     "seemoova-source/maqam-al-harf": [
       {
         "tag": "v1.0.14",
         "at": "2026-12-19T05:50:22Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.14"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.14",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.13",
         "at": "2026-12-18T13:36:14Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.13"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.13",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.12",
         "at": "2026-12-18T13:12:33Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.12"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.12",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.11",
         "at": "2026-12-18T12:19:18Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.11"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.11",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.10",
         "at": "2026-12-18T11:54:17Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.10"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.10",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.9",
         "at": "2026-12-18T10:55:30Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.9"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.9",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.8",
         "at": "2026-12-18T10:37:43Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.8"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.8",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.7",
         "at": "2026-12-18T10:00:01Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.7"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.7",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.6",
         "at": "2026-12-18T09:46:20Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.6"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.6",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.5",
         "at": "2026-12-18T08:26:33Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.5"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.5",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.3",
         "at": "2026-12-18T08:07:47Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.3"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.3",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       },
       {
         "tag": "v1.0.2",
         "at": "2026-12-18T07:35:00Z",
-        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.2"
+        "url": "https://github.com/seemoova-source/maqam-al-harf/releases/tag/v1.0.2",
+        "note": "قاعة الهولوجرام — نسخة أندرويد (APK) وويندوز."
       }
     ],
     "seemoova-source/nasij-al-huroof": [
       {
         "tag": "v1.0",
         "at": "2026-12-18T07:14:57Z",
-        "url": "https://github.com/seemoova-source/nasij-al-huroof/releases/tag/v1.0"
+        "url": "https://github.com/seemoova-source/nasij-al-huroof/releases/tag/v1.0",
+        "note": "## ناسج الحروف ١.٠\n\nمساحة كتابة عربية (RTL) تعمل بدون إنترنت، لكل أنواع الكتابة: رواية، قصة أطفال، قصة قصيرة، خواطر، مقال، سيناريو، شعر، مذكّرات، بحث.\n\n- صفحة مخطوط بخط عربي واضح، فصول/صفحات/مقاطع حسب النوع، وأجزاء/أبواب عند الحاجة.\n- خزنة شخصيات، خريطة عالم بدبابيس تتحرك، خط زمني، أفكار، بحث في كل شيء.\n- مساعد إقتراحات محلي (بدون إنترنت) وقوالب لكل نوع.\n- عدّاد كلمات وهدف يومي ونسبة إنجاز (وبلا عدّاد في الشعر).\n- ريشة ذهبية تتبع الكتابة.\n- حفظ تلقائي على الجهاز + تصدير Word / PDF / نص / نسخة احتياطية.\n- ثيمات: ليلي، شموع، أكاديمي داكن.\n- صورة لكل صفحة في «قصة أطفال» وتصدير PDF بمقاس كتاب أطفال ٨.٥×٨.٥ بوصة.\n\n### الملفات\n- `Nasij-Al-Huroof-1.0-android.apk` — أندرويد ٥.٠ وأحدث.\n- `Nasij-Al-Huroof-1.0-win-x64.zip` — ويندوز ٦٤-بت، بدون تثبيت: فك الضغط وشغّل `NasijAlHuroof.exe`.\n\n### الويب\nhtt"
       }
     ],
     "seemoova-source/rawi-game": [
       {
         "tag": "harb-al-riwayat-v1.2.0",
         "at": "2026-12-14T12:19:16Z",
-        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.2.0"
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.2.0",
+        "note": "إصدار ١.٢.٠ — لكل رواية بطلها من نصها.\n\n- بطل خاص لكل رواية مرسوم من وصفه في النص نفسه، مش من الخيال: عبد الرحمن السرايا (وادي السراج)، آدم (قلم وألم)، إيليان (مملكة ما وراء الزمن)، ليلى (أغنية الأثير)، ياسين (وصف الصمت)، نوح (حكاية نوح والهدهد)، وإثار (إثار والكتاب الذي غنّى).\n- حمدي هو بطل «الورقة السوداء» و«قاتل الخلود» و«عهد الأبدية» — نفس الشخص، فبقى له نفس الشكل في التلاتة بدل تلات أشكال مختلفة.\n- بلَيت (عالم) تانية للثلث الأخير من الفصول في: قلم وألم (مكتب الكاتب في صباح رمادي)، وصف الصمت (ورشة ترميم الكتب على البحر)، أغنية الأثير (علية الكتب القديمة فوق مدينة الظلال)، مملكة ما وراء الزمن (ورشة الساعاتي ب٣٣ ساعة).\n- نفس التوقيع (نفس الـkeystore) فالتحديث يتركب فوق ١.١.١."
       },
       {
         "tag": "harb-al-riwayat-v1.1.1",
         "at": "2026-12-13T17:11:52Z",
-        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.1.1"
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.1.1",
+        "note": "إصدار ١.١.١ — زر «اقترح فكرة».\n\n- زر «اقترح فكرة» في شريط القائمة جنب الذهب والفصول، بيفتح فورم بسيط: اسمك (اختياري) + الفكرة.\n- الاقتراح بيوصل على بريد صاحب اللعبة، والموضوع فيه اسم اللعبة «فكرة جديدة — حرب الروايات»، وجوّه اللعبة والاسم والفكرة.\n- اللعبة كلها بتفضل شغالة من غير نت زي ما هي — الاقتراح هو الحاجة الوحيدة اللي بتحتاج نت.\n- لو مفيش نت وقت الإرسال: الاقتراح بيتحفظ جوه التطبيق وبيظهر «هتتبعت لوحدها أول ما النت يرجع»، وبيتحاول تاني أول ما النت يرجع وكل ٢٥ ثانية وبفترات متزايدة لحد ما يتبعت. مفيش اقتراح بيضيع، والتطبيق مابيقفش.\n- صلاحية الإنترنت اتضافت للأندرويد عشان الفورم بس.\n- نفس التوقيع (نفس الـkeystore) فالتحديث يتركب فوق ١.١.٠."
       },
       {
         "tag": "harb-al-riwayat-v1.1.0",
         "at": "2026-12-13T05:02:46Z",
-        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.1.0"
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.1.0",
+        "note": "إصدار ١.١.٠ — كل روايات حمدي بقت قابلة للعب.\n\n- كل واحدة من الروايات الإحدى عشرة بقى ليها عالمها الخاص (بلَيت) مبني على وصف عالمها في نصها: ورشة الساعاتي على مرفأ «مملكة ما وراء الزمن»، مدينة الظلال وبوابة الأثير «أغنية الأثير»، شقة الكاتب «قلم وألم»، البيت الساحلي «وصف الصمت»، الشارع الضبابي «كتاب ياسين»، زنزانة الحجر الأسود «قاتل الخلود»، ساحة السجون الزجاجية «عهد الأبدية»، حارة الساعاتي والهدهد «حكاية نوح والهدهد».\n- اسم بطل كل رواية وشخصياتها من النص نفسه، وسطر «شخصيات الرواية» فوق شبكة الفصول.\n- فصول كل رواية اتصححت من نص الرواية: العناوين والأرقام الحقيقية (الورقة السوداء ٢٦، أغنية الأثير ٣٤، عهد الأبدية ٢٩، قاتل الخلود ١٦...).\n- تصحيح عالم «إثار والكتاب»: البورتر اللي فيه منارة ونخلة اتشال واتبدّل برف كتب خشب.\n- التوقيع نفسه (نفس الـkeystore) فالتحديث يتركب فوق النسخة القديمة."
       },
       {
         "tag": "rawi-valley-v1.0.2",
         "at": "2026-12-12T06:06:55Z",
-        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/rawi-valley-v1.0.2"
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/rawi-valley-v1.0.2",
+        "note": "تطبيق أندرويد للعبة «الراوي · وادي السراج» — يفتح بالعرض تلقائيًا ويملأ الشاشة.\n\n- اللعبة كاملة جوّاه وتعمل بدون إنترنت.\n- نسخة الويندوز باقية في الإصدار 1.0.1."
       },
       {
         "tag": "rawi-valley-v1.0.1",
         "at": "2026-12-12T05:52:35Z",
-        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/rawi-valley-v1.0.1"
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/rawi-valley-v1.0.1",
+        "note": "لعبة «الراوي · وادي السراج» — تطبيقات أندرويد وويندوز.\n\n**ويندوز (exe):** ملف واحد portable — كليك واحدة تفتح اللعبة، من غير تثبيت.\n**أندرويد (APK):** تطبيق شاشة كاملة، اللعبة جوّاه.\n\nاللعبة كلها ملف HTML واحد بكل أصوله (رسومات وأصوات) جوّاه، فالتطبيقان يعملان بدون إنترنت.\nمبنيان من نفس المصدر `game/index.html` (نسخة «الراوي · وادي السراج» المعتمدة)."
       },
       {
         "tag": "harb-al-riwayat-v1.0.3",
         "at": "2026-12-12T09:22:25Z",
-        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.0.3"
+        "url": "https://github.com/seemoova-source/rawi-game/releases/tag/harb-al-riwayat-v1.0.3",
+        "note": "لعبة «حرب الروايات» — تطبيق أندرويد (يفتح بالعرض) وملف ويندوز واحد portable.\n\n- الاسم الجديد «حرب الروايات» ظاهر في عنوان اللعبة وداخل شاشة الرف وفي أسماء الملفات.\n- رواية «وادي السراج» باقية باسمها داخل اللعبة.\n- اللعبة كاملة جوّاه (صفر طلبات شبكة) وتعمل بدون إنترنت."
       }
     ],
     "seemoova-source/rawnaq": [
       {
         "tag": "v1.0.0-dev6",
         "at": "2026-12-04T08:18:23Z",
-        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/v1.0.0-dev6"
+        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/v1.0.0-dev6",
+        "note": "روّنق: no paths left to the upstream project, our own changelog and modification notice, and the local engine that runs the model on this PC."
       },
       {
         "tag": "v1.0.0-dev5",
         "at": "2026-12-04T07:07:12Z",
-        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/v1.0.0-dev5"
+        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/v1.0.0-dev5",
+        "note": "No-credit build: free OpenRouter models; never shows a setup checklist, even on an existing profile."
       },
       {
         "tag": "models-android-1.0.0",
         "at": "2026-12-04T11:47:53Z",
-        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/models-android-1.0.0"
+        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/models-android-1.0.0",
+        "note": "Android on-device engines (llama.cpp, whisper.cpp) and the two small open models. See NOTICE."
       },
       {
         "tag": "models-1.0.0",
         "at": "2026-12-04T08:32:18Z",
-        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/models-1.0.0"
+        "url": "https://github.com/seemoova-source/rawnaq/releases/tag/models-1.0.0",
+        "note": "مكوّنات التشغيل المحلي في روّنق: Qwen2.5-7B-Instruct (Q4_K_M) مقسّم ثلاثة أجزاء، وwhisper large-v3-turbo للتحويل الصوتي، وruntime للـ llama.cpp وwhisper.cpp لويندوز.\n\nالتطبيق ينزّلها ويجمعها بنفسه عند أول تشغيل، أو اجمعها يدوياً: cat qwen2.5-7b-instruct-q4_k_m.gguf.0*.part > Qwen2.5-7B-Instruct-Q4_K_M.gguf ثم تحقق من SHA256SUMS.txt.\n\nالتراخيص: Apache-2.0 (Qwen2.5), MIT (whisper.cpp وllama.cpp), MIT (openai-whisper large-v3-turbo weights)."
       }
     ],
     "seemoova-source/rawnaq-anime": [
       {
         "tag": "v1.5.1",
         "at": "2026-12-13T17:00:39Z",
-        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/v1.5.1"
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/v1.5.1",
+        "note": "الإرسال بقى بمسارين: طلب مباشر، ولو اترفض (حماية الخدمة بترفض الطلبات اللي مش من متصفح) التطبيق بيبعت من صفحة الإرسال في محرك المتصفح المدمج تلقائيًا. الطابور الأوفلاين زي ما هو: الاقتراح بيتحفظ الأول، بيتبعت لما النت يرجع، وبيتمسح بس بعد نجاح الإرسال.\nAndroid: RawnaqAnime-v1.5.1.apk\nWindows: RawnaqAnime-Windows-1.5.1.zip"
       },
       {
         "tag": "v1.5",
         "at": "2026-12-13T16:58:07Z",
-        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/v1.5"
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/v1.5",
+        "note": "إرسال الاقتراح بقى عبر Web3Forms من كود التطبيق نفسه (مش صفحة خارجية). الطابور الأوفلاين زي ما هو: الاقتراح بيتحفظ الأول، وبيتبعت لما النت يرجع، وبيتمسح بس بعد نجاح الإرسال. شيلنا FormSubmit بالكامل.\nAndroid: RawnaqAnime-v1.5.apk\nWindows: RawnaqAnime-Windows-1.5.zip"
       },
       {
         "tag": "rawnaq-anime-v1.4",
         "at": "2026-12-13T16:55:07Z",
-        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.4"
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.4",
+        "note": "الجديد:\n- زر «اقترح فكرة» في الإعدادات: اسم اختياري + الفكرة، وبتوصل على بريد صاحب التطبيق مع اسم التطبيق.\n- طابور إرسال: لو النت مقطوع، الاقتراح بيتحفظ جوه التطبيق (مش بيضيع) وبيتبعت أول ما النت يرجع، والتطبيق بيقول للمستخدم إنه مستني.\n- باقي البرنامج شغال أوفلاين زي ما هو؛ الاقتراح هو الحاجة الوحيدة اللي بتحتاج نت.\n- صفحة الإرسال مستضافة على GitHub Pages: https://seemoova-source.github.io/rawnaq-anime/suggest.html"
       },
       {
         "tag": "rawnaq-anime-v1.3.1",
         "at": "2026-12-13T06:25:47Z",
-        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.3.1"
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.3.1",
+        "note": "تحديث أمان للأندرويد: لو الواجهة ما اتحمّلتش على جهاز معين، البرنامج بيعرض رسالة بالسبب وزرار «إعادة المحاولة» بدل شاشة سودة. نفس مميزات 1.3 بالكامل. نسخة ويندوز زي ما هي (1.3)."
       },
       {
         "tag": "rawnaq-anime-v1.3",
         "at": "2026-12-12T19:55:33Z",
-        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.3"
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.3",
+        "note": "الجديد:\n- المفضلة (watchlist): ★ في صفحة المسلسل، ☆ في مشغّل الفيديو، و«☆ مفضلة» في المتصفح الداخلي. كارت «المفضلة» في الرئيسية، وبتتحفظ بعد إغلاق البرنامج.\n- المصادر: مواقع الدونغهوا العربي المجانية بس (مملكة الدونغهوا، Emixap). اتشال «دونغهوا أرابيك» لأن مشغّله مش متأكد منه، واتشال من أي تنصيب قديم أوتوماتيك.\n- «كمّل من آخر مكان» شغال للحلقات المحلية (حفظ الموضع + الحلقة التالية تلقائي).\n- الأندرويد v1.3 بتتنصب فوق النسخ القديمة (versionCode 3، نفس مفتاح التوقيع)."
       },
       {
         "tag": "rawnaq-anime-v1.2",
         "at": "2026-12-12T17:28:50Z",
-        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.2"
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.2",
+        "note": "الجديد:\n- مواقع الدونغهوا العربي المجانية بقت أول حاجة في «إدارة المصادر»: دونغهوا أرابيك، مملكة الدونغهوا، Emixap. ضغطة واحدة تفتحها جوه البرنامج.\n- المصادر الرسمية اللي بتحتاج اشتراك (نتفليكس، شاهد، كرانشي رول، iQIYI، WeTV، Prime Video، Disney+، Viki...) اتشالت من القايمة الافتراضية. أي موقع تحبه تضيفه بنفسك من «ضيف مصدر».\n- فلترة روابط الإعلانات اللي بتظهر بشكل m3u8 وهي مش الفيديو.\n- تشغيل HLS (m3u8) في مشغّل ويندوز.\n- الأندرويد: نسخة v1.2 بتتنصب فوق v1.0 (نفس مفتاح التوقيع)."
       },
       {
         "tag": "rawnaq-anime-v1.1",
         "at": "2026-12-12T17:12:18Z",
-        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.1"
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.1",
+        "note": "تحديث ويندوز: تشغيل روابط m3u8 (HLS) في المشغّل عبر hls.js، فالفيديو المباشر المكتشف من المتصفح الداخلي بيشتغل كمان لو شكله m3u8. الأندرويد زي ما هو (المشغّل الأصلي بيدعم HLS)."
       },
       {
         "tag": "rawnaq-anime-v1.0",
         "at": "2026-12-12T17:11:39Z",
-        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.0"
+        "url": "https://github.com/seemoova-source/rawnaq-anime/releases/tag/rawnaq-anime-v1.0",
+        "note": "أول إصدار: تطبيق أندرويد ونسخة ويندوز بنفس الواجهة.\n- مكتبة محلية: مسلسلات ومواسم وحلقات، بحث، أغلفة، ومتابعة آخر حلقة.\n- مشغّل داخلي: فيديو محلي أو رابط، ترجمة SRT وASS، حجم الخط واللون والخلفية، وتحميل ملف ترجمة من الجهاز.\n- إدارة مصادر: تضيف مواقعك مرة واحدة، والبرنامج يفتحها في متصفح داخلي ويكتشف الفيديو المباشر ويشغّله في المشغّل.\n- الملفات: RawnaqAnime-v1.0.apk (أندرويد) و RawnaqAnime-Windows-1.0.zip (ويندوز: فك الضغط وافتح RawnaqAnime.exe)."
       }
     ],
     "seemoova-source/rawnaq-bridge": [
       {
         "tag": "bridge-v2",
         "at": "2026-12-11T15:29:08Z",
-        "url": "https://github.com/seemoova-source/rawnaq-bridge/releases/tag/bridge-v2"
+        "url": "https://github.com/seemoova-source/rawnaq-bridge/releases/tag/bridge-v2",
+        "note": "Self-contained Windows bridge. No Python needed. First run downloads the speech model. RawnaqBridge-translate.bat adds translation through OpenRouter.\n\nv2 fixes speech recognition. v1 shipped PyAV 19.0.2, and PyAV 19 removed the metadata_errors argument that faster-whisper 1.2.1 passes to av.open(), so every audio request crashed with TypeError: open() got an unexpected keyword argument 'metadata_errors'. av is now pinned below 19, and the build runs a real Arabic transcription test on the built exe before publishing.\n\nSHA256: b0911abcefca34185078c53df525e33d10c7a2c945638a7dded8b53e0afa4683"
       },
       {
         "tag": "bridge-v1",
         "at": "2026-12-04T05:02:50Z",
-        "url": "https://github.com/seemoova-source/rawnaq-bridge/releases/tag/bridge-v1"
+        "url": "https://github.com/seemoova-source/rawnaq-bridge/releases/tag/bridge-v1",
+        "note": "**Superseded by bridge-v2 - the exe in this release cannot transcribe audio.** This build shipped PyAV 19.0.2, and PyAV 19 removed the metadata_errors argument that faster-whisper 1.2.1 passes to av.open(), so every audio request crashed with TypeError: open() got an unexpected keyword argument 'metadata_errors'. Text chat worked; speech did not. Download bridge-v2 instead: https://github.com/seemoova-source/rawnaq-bridge/releases/tag/bridge-v2"
       }
     ],
     "seemoova-source/sarab-voice": [
       {
         "tag": "latest",
         "at": "2026-12-11T13:23:39Z",
-        "url": "https://github.com/seemoova-source/sarab-voice/releases/tag/latest"
+        "url": "https://github.com/seemoova-source/sarab-voice/releases/tag/latest",
+        "note": "نزّل Sarab.exe وشغّله. الموديل بينزل أول مرة لوحده (5.6 جيجا)."
       }
     ],
     "seemoova-source/siraj-3d": [
       {
         "tag": "v5.7.0",
         "at": "2026-12-12T19:29:13Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.7.0"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.7.0",
+        "note": "إصلاح مهم: شيلنا صورة الكاتب الشخصية من مشهد المكتبة ثلاثية الأبعاد.\n\n- قاعدة حمدي: صورته متظهرش في أي حاجة غير قسم «عن الكاتب». الصورة كانت معلقة في المشهد، اتشالت من كل مكان فيه.\n- القاعة والبورتريهات الستة زي ما هي."
       },
       {
         "tag": "v5.6.0",
         "at": "2026-12-12T19:15:22Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.6.0"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.6.0",
+        "note": "تحديث المكتبة ثلاثية الأبعاد: القاعة الداخلية الجديدة.\n\n- قاعة داخلية جديدة بالكامل: حجر وخشب ودهبي، سقف بعروق خشب، قوس في آخر القاعة، إضاءة دافئة.\n- ظلال حقيقية للأجسام على الأرض والحوائط.\n- رفوف الكتب بقت بملمس خشب حقيقي، وكل رف عليه كتب واقفة على أرضه.\n- ست شخصيات من رواياتك بقت معلقة على حوائط القاعة في إطارات دهبية، وتحتها لوحة بالاسم واسم الرواية: أركان، عبد الرحمن السرايا، حمدي، إثار، يارا، آدم.\n- الشكل القديم للأجسام والشخصيات زي ما هو، القاعة بس هي اللي اتغيرت.\n\nنسخة الويندوز هتنزل في تحديث منفصل."
       },
       {
         "tag": "v5.5.0",
         "at": "2026-12-11T17:16:14Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.5.0"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.5.0",
+        "note": "الروايات الثلاث الجديدة مضافة (العالم الذهبي)."
       },
       {
         "tag": "v5.4",
         "at": "2026-12-10T19:37:21Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.4"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.4",
+        "note": "v5.4: رواية «من كتبنا؟» بقى اسمها «الورقة السوداء» بغلافها الجديد في العالم الذهبي ثلاثي الأبعاد وفي المكتبة. موقّعة بنفس مفتاح الإصدار — تركّب فوق 5.3 من غير مسح."
       },
       {
         "tag": "v5.1",
         "at": "2026-12-04T17:42:58Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.1"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.1",
+        "note": "رابط مكتبة السراج الميت اتبدّل برابط شغال (https://seemoova-source.github.io/siraj-web/). لا تغيير غير كده."
       },
       {
         "tag": "v5.0",
         "at": "2026-12-04T14:57:44Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.0"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v5.0",
+        "note": "54 realistic statues of the app characters in the 3D world. Author photo restored."
       },
       {
         "tag": "v4.9",
         "at": "2026-12-04T12:20:10Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.9"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.9",
+        "note": "إعادة صورة المؤلف في صفحة عن الكاتب (فقط)"
       },
       {
         "tag": "v4.8",
         "at": "2026-12-04T06:27:33Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.8"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.8",
+        "note": "إزالة الصور الشخصية، الهدهد بشفافية"
       },
       {
         "tag": "v4.7",
         "at": "2026-12-04T03:45:55Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.7"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/v4.7",
+        "note": "إصلاح: صوت مطلع الفصل كان يطلب c00-*.mp3 وهو ملف غير موجود. الآن يطلب c01-* ويشتغل."
       },
       {
         "tag": "win-v26",
         "at": "2026-12-04T17:47:19Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v26"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v26",
+        "note": "رابط مكتبة السراج الميت اتبدّل برابط شغال. بناء ويندوز v26 (كان v25)."
       },
       {
         "tag": "win-v25",
         "at": "2026-12-04T16:45:51Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v25"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v25",
+        "note": "Windows v25. Folder name inside the archive matches the release. The version v25 shows in the window title and in the About sheet. Assistant voice clips now say ميمون."
       },
       {
         "tag": "win-v24",
         "at": "2026-12-04T15:32:42Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v24"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v24",
+        "note": "Windows: 54 statues + author photo"
       },
       {
         "tag": "win-v23",
         "at": "2026-12-04T06:32:30Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v23"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v23",
+        "note": "بدون صور شخصية، الهدهد بشفافية"
       },
       {
         "tag": "win-v22",
         "at": "2026-12-04T03:48:57Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v22"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v22",
+        "note": "نسخة ويندوز مع إصلاح صوت مطلع الفصل (كان يطلب c00-*.mp3)."
       },
       {
         "tag": "win-v21",
         "at": "2026-12-04T02:24:49Z",
-        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v21"
+        "url": "https://github.com/seemoova-source/siraj-3d/releases/tag/win-v21",
+        "note": "نسخة ويندوز (Electron) مع ميزة البحث داخل نصوص كل الفصول."
       }
     ],
     "seemoova-source/siraj-reading": [
       {
         "tag": "sarrab-v1.7.91",
         "at": "2026-12-18T06:59:46Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.91"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.91",
+        "note": "صفحة المصحف بقت أفخم وأقرب للصورة المرجعية اللي بعتها حمدي:\n\n- توهّج أقوى وأغنى على حواف الصفحات: خط أزرق سماوي مضيء + حد ذهبي، وهالة زرقاء خارجية حوالين الكتاب.\n- إطار HUD أوضح وأكتر تفاصيل حوالين الكتاب: أركان مزدوجة (أزرق + ذهبي)، شرائط جانبيه بعلامات، عُقد مضيئة على الأربع أركان، شرطة سكانر بتتحرك، وقراءة الصفحة واسم السورة تحت الكتاب.\n- أشعة ضوء طالعة من تحت الكتاب، وبِركة نور على الأرضية، وانعكاس، وتوهّج خلفي.\n- خلفية القاعة أغمق مع عناصر مضيئة بعيدة (بوكيه وأقواس) عشان الكتاب يبان مركز المشهد.\n- عمق خفيف: بارالاكس على حركة الماوس في الويندوز، وميل الجهاز على الموبايل.\n\nالنص زي ما هو ١٠٠٪: صور مصحف المدينة الحقيقية من غير أي فلتر أو طبقة إضاءة فوق الورق، والوضع النهاري ورقه أبيض ونصه غامق. التوهّج كله حوالين الكتاب مش فوقه.\n\nاللي اتحفظ: ٦٠٤ صفحة، تبديل «صورة/نص»، ملاءمة الصفحة لارتفا"
       },
       {
         "tag": "sarrab-v1.7.90",
         "at": "2026-12-18T06:33:21Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.90"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.90",
+        "note": "صفحة المصحف بقت بشكل هولوجرام: صور مصحف المدينة الحقيقية (٦٠٤ صفحة) جوه كتاب مفتوح ٣D، الصفحات بتنوّر أزرق سماوي على الحواف وحوافها ذهبية، وخلف الكتاب توهّج، وحواليه عناصر واجهة مستقبلية خفيفة (إطار HUD، خطوط، نقط، اسم المصحف).\n\nاللي اتحفظ زي ما هو: النص هو صور المصحف الحقيقية مش نص مرسوم، زرار «صورة/نص» بيبدّل، الصفحة ملزوقة على ارتفاع الشاشة وآخر سطر مش بيتقطع، صفحة واحدة على الموبايل، الوضع النهاري مقروء، والأذان والكبسولة والتبويبات ملمسناهاش.\n\nالتوهّج كله CSS خفيف — مفيش شيدر ولا كانفس، فالتقليب سريع ومفيش استهلاك زيادة."
       },
       {
         "tag": "sarrab-v1.7.89",
         "at": "2026-12-16T12:59:50Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.89"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.89",
+        "note": "تصحيح محتوى: شيلنا اسم الصوت من صفحة المصادر ومن ملف اقرأني، وبقى «صوت الراوي» في كل حاجة. نفس باقي اللي في ١٫٧٫٨٨: كل الأذكار بصوت واحد مولّد، وإصلاح آخر سطر تحت شريط التشغيل."
       },
       {
         "tag": "sarrab-v1.7.88",
         "at": "2026-12-16T12:55:42Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.88"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.88",
+        "note": "نسخة ويندوز ١٫٧٫٨٨: كل الأذكار بصوت الراوي المولّد بإعداد واحد، وإصلاح قطع آخر سطر تحت شريط التشغيل. (اللي بعدها ١٫٧٫٨٩ وفيها تصحيح اسم الصوت — الأفضل تنزيل ١٫٧٫٨٩.)"
       },
       {
         "tag": "sarrab-v1.7.87",
         "at": "2026-12-14T20:24:22Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.87"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.87",
+        "note": "كاريوكي نص الأذان: الكارت بقى يستوعب الـ١٢ سطر كلهم من غير قص (اتقاس على ٧٢٠ و١٠٨٠ و١٤٤٠)، وشريط الأذان المستدير بيختفي أثناء الكاريوكي فمفيش تراكب."
       },
       {
         "tag": "sarrab-v1.7.86",
         "at": "2026-12-14T20:19:48Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.86"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.86",
+        "note": "كاريوكي نص الأذان: بيت كارت فيه نص الأذان والسطر الحالي بيتظلّل مع الصوت، وزرار إيقاف جوه الكارت."
       },
       {
         "tag": "sarrab-v1.7.85",
         "at": "2026-12-14T19:10:32Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.85"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.85",
+        "note": "مؤذنو إسلام ويب: ١٤٣ أذانًا بصوت ١٢٤ مؤذنًا جوه التطبيق، بحث بالاسم أو البلد، استماع فوري، ورجوع تلقائي لأذان الحرم المكي لو النت قطع."
       },
       {
         "tag": "sarrab-v1.7.84",
         "at": "2026-12-14T19:04:47Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.84"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.84",
+        "note": "نسخة الويندوز ١.٧.٨٤: شاشة «معلومات النسخة» (الإصدار/المنصة/تاريخ البناء) داخل دليل سَراب، وفحص أخطاء تلقائي بعد كل بناء."
       },
       {
         "tag": "sarrab-v1.7.83",
         "at": "2026-12-14T18:58:35Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.83"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.83",
+        "note": "**نسخة ويندوز** — الإصدار 1.7.83.\n\nنفس إصدار الأندرويد 1.7.83. الجديد فيه: شاشات الشرح داخل التطبيق وزر (!) لكل قسم مع دليل عام، إلى جانب كل ما أُضيف من 1.7.72: قارئ الآيات، بطاقة الكلمة، وضع الحفظ، المتشابهات، الفهرس والعلامات، التحميلات أوفلاين، الورد والختمة والاختبارات، والكبسولة الأفقية أعلى الشاشة.\n\n**التثبيت:** فكّ الضغط ثم شغّل `Sarrab-win32-x64/Sarrab.exe`.\n\nsha256: `c9ceb5598bd689515dfd383c4fc96789d6c03beb27376d3bde8ab56491282b94`"
       },
       {
         "tag": "sarrab-v1.7.82",
         "at": "2026-12-14T18:55:20Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.82"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.82",
+        "note": "نسخة ويندوز 1.7.82.\n\n**جديد: الورد والاختبار** — من قسم القرآن زر «الورد والاختبار»:\n- **ورد القراءة والختمة:** يحدد لك ورد اليوم (مثلاً من الصفحة ١ إلى ٤)، وتختار عدد الصفحات في اليوم (١–٤٠)، وزر «تمّ ورد اليوم» يسجّل التقدم. شريط تقدّم الختمة بيقول «٤ من ٦٠٤ صفحة (١٪) · باقي ٦٠٠ · حوالي ١٥٠ يوم» وبيتحدث مع كل ورد. التقدم محفوظ على الجهاز.\n- **اختبارات القرآن:** ١٠ أسئلة «أكمل الآية» بثلاث اختيارات، بتتصحح فورًا (أخضر/أحمر) وبتقول الآية الصحيحة ومرجعها (سورة:آية)، وفي الآخر نتيجة من ١٠ وإمكانية اختبار جديد. الأسئلة بتتولّد من نص القرآن المخزَّن جوه التطبيق — بدون نت.\n\n**من 1.7.81:** تحميل التفسير أوفلاين + حفظ موضع الكلمة.\n**من 1.7.80:** الكبسولة أفقية أعلى الشاشة.\n**من 1.7.79:** تحميل التلاوات والتشغيل بدون إنترنت.\n**من 1.7.78:** الفهرس والعلامات. **1.7.77:** المتشابهات. **1.7.76:** وضع "
       },
       {
         "tag": "sarrab-v1.7.81",
         "at": "2026-12-14T18:53:15Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.81"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.81",
+        "note": "نسخة ويندوز 1.7.81.\n\n**جديد:**\n- **تحميل التفسير أوفلاين:** في صفحة التحميلات زر «تحميل تفسيرها» ينزّل التفسير الميسر لكل آيات السورة ويحفظه على الجهاز، وبعدها تبويب التفسير في بطاقة الكلمة بيفتح من الجهاز بدون إنترنت.\n- صفحة التحميلات بقت بتفرّق بين التلاوة والتفسير: «سورة ١١٢ · مشاري العفاسي — ٤ آية محفوظة» و«تفسير سورة ١١٢ — ٤ آية تفسير محفوظة».\n- **حفظ موضع الكلمة:** زر «حفظ الموضع» في بطاقة الكلمة يحفظ السورة والآية ورقم الكلمة ونصها، وتظهر في تبويب «العلامات» في الفهرس بعلامة ★ ويمكن حذفها.\n\n**من 1.7.80:** الكبسولة أفقية بعرض الشاشة أعلى التطبيق تحت شريط الحالة.\n**من 1.7.79:** تحميل التلاوات والتشغيل بدون إنترنت.\n**من 1.7.78:** الفهرس + العلامات.\n**من 1.7.77:** المتشابهات.\n**من 1.7.76:** وضع الحفظ + إصلاحات العرض.\n**من 1.7.75:** بطاقة الكلمة.\n**من 1.7.74:** قارئ الآيات.\n\n**لم يكتمل ب"
       },
       {
         "tag": "sarrab-v1.7.80",
         "at": "2026-12-14T18:50:47Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.80"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.80",
+        "note": "نسخة ويندوز 1.7.80.\n\n**تعديل بناءً على ملاحظة حمدي:** الكبسولة (dynamic island) بقت **أفقية بعرض الشاشة أعلى التطبيق**، تحت شريط الحالة بمسافة أمان (٦px + مساحة شريط الحالة) عشان درج الإشعارات والساعة ما يغطوهاش، وكل عناصرها أفقية.\n- مقاسها: ٣٩٦×٤٦ بكسل، من ٨ إلى ٤٠٤ أفقيًّا، وtop = ٦px تحت شريط الحالة.\n- عند فتحها بتتمدّد لتحت (٣٦٨px) بنفس العرض، وكل الأقسام ظاهرة.\n- **اتأكدت إنها مش بتغطي أي زرار:** فحصت شاشة التحميلات (سورة، قارئ، تحميل السورة، القائمة، الإغلاق) وكلها خارج حدود الكبسولة.\n- صفحة التحميلات اتظبط تخطيطها كمان: اسم السورة والقارئ في سطر، وعدد الآيات تحته، وزر الحذف على الشمال — مفيش تداخل.\n\n**من 1.7.79:** التحميلات (تنزيل تلاوة السورة وحفظها وتشغيلها بدون إنترنت).\n**من 1.7.78:** الفهرس (١١٤ سورة، ٣٠ جزءًا، ٦٠ حزبًا، ٧ منازل) + العلامات.\n**من 1.7.77:** المتشابهات (٥١٧٣ عبارة"
       },
       {
         "tag": "sarrab-v1.7.79",
         "at": "2026-12-14T18:44:34Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.79"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.79",
+        "note": "نسخة ويندوز 1.7.79.\n\n**جديد: التحميلات (استماع بدون إنترنت)** — من قسم القرآن اضغط «التحميلات»:\n- تختار السورة والقارئ، وتضغط «تحميل السورة»، فتُنزَّل تلاوة الآيات آية آية وتُحفظ على الجهاز داخل قاعدة بيانات محلية.\n- شريط تقدّم حقيقي يقول «جارٍ تحميل سورة ١١٢ — ٢ من ٤ (٥٠٪)».\n- صفحة التحميلات تعرض كل سورة محمَّلة وعدد آياتها مع زر حذف.\n- المشغّل يستخدم الملف المحفوظ أولًا (blob من الجهاز)، فالتلاوة تعمل بدون إنترنت بعد التحميل.\n\n**من 1.7.78:** الفهرس (١١٤ سورة، ٣٠ جزءًا، ٦٠ حزبًا، ٧ منازل) + العلامات المرجعية.\n**من 1.7.77:** المتشابهات (٥١٧٣ عبارة متكررة + ١٨٢٢ زوج آيات متشابهة).\n**من 1.7.76:** وضع الحفظ + إصلاحات العرض.\n**من 1.7.75:** بطاقة الكلمة (معنى وإعراب وتفسير ومشاركة).\n**من 1.7.74:** قارئ الآيات (١١٤ سورة، ١٤ قارئًا، تتبّع الآية، تكرار، سرعة).\n\n**لم يكتمل بعد:** تحميل التفاسير للا"
       },
       {
         "tag": "sarrab-v1.7.78",
         "at": "2026-12-14T18:42:12Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.78"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.78",
+        "note": "نسخة ويندوز 1.7.78.\n\n**جديد: فهرس القرآن + العلامات المرجعية** — من قسم القرآن اضغط «الفهرس»:\n- تبويب **السور**: ١١٤ سورة بالاسم العربي والإنجليزي وعدد الآيات ومكية/مدنية.\n- تبويب **الأجزاء**: ٣٠ جزءًا، كل جزء مع بدايته (سورة وآية).\n- تبويب **الأحزاب**: ٦٠ حزبًا ببداياتها.\n- تبويب **المنازل**: ٧ منازل ببداياتها.\n- الضغط على أي مدخل يفتح قارئ الآيات على السورة والآية المطلوبة مباشرة.\n- تبويب **العلامات**: زر ☆ في قارئ الآيات يحفظ الآية، والعلامات تظهر هنا مع نصها ويمكن حذفها.\n\nكل بيانات الفهرس مخزَّنة داخل التطبيق (لا تحتاج إنترنت).\n\n**من 1.7.77:** قسم المتشابهات (٥١٧٣ عبارة متكررة + ١٨٢٢ زوج آيات متشابهة + بحث).\n**من 1.7.76:** وضع الحفظ، إصلاح تظليل الكلمة، إصلاح شريط الأدوات.\n**من 1.7.75:** بطاقة الكلمة (معنى وإعراب وتفسير ومشاركة).\n**من 1.7.74:** قارئ الآيات (١١٤ سورة، ١٤ قارئًا، تتبّع ا"
       },
       {
         "tag": "sarrab-v1.7.77",
         "at": "2026-12-14T18:39:53Z",
-        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.77"
+        "url": "https://github.com/seemoova-source/siraj-reading/releases/tag/sarrab-v1.7.77",
+        "note": "نسخة ويندوز 1.7.77.\n\n**جديد: قسم المتشابهات** — من قسم القرآن اضغط «المتشابهات»:\n- تبويب «عبارات متكررة ١٠٠٪»: ٥١٧٣ عبارة متكررة حرفيًّا من نص القرآن المخزَّن داخل التطبيق، مرتّبة بالأكثر تكرارًا، وكل عبارة معها عدد الآيات ومراجعها، والضغط عليها يفتح نص الآيات كاملة.\n- تبويب «آيات متشابهة»: ١٨٢٢ زوجًا من الآيات التي تشترك في عبارة من خمس كلمات أو أكثر، مع نص الآيتين والعبارة المشتركة بينهما.\n- بحث فوري داخل العبارات.\n\n**من 1.7.76:** وضع الحفظ (إخفاء وتسميع وتكرار ثلاث مرات)، إصلاح تظليل الكلمة، وإصلاح شريط أدوات القرآن.\n**من 1.7.75:** بطاقة الكلمة (المعنى والإعراب والتفسير ومشاركة الآية).\n**من 1.7.74:** قارئ الآيات (١١٤ سورة، ١٤ قارئًا، تتبّع الآية، تكرار، سرعة).\n\n**لم يكتمل بعد:** القراءات المتواترة (لا مصدر موثّق)، الفهرس بالجزء والحزب والمنزل، العلامات المرجعية وحفظ موضع الكلمة، التحميل"
       }
     ],
     "seemoova-source/siraj-village": [
       {
         "tag": "v2.5.0",
         "at": "2026-12-11T17:15:58Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.5.0"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.5.0",
+        "note": "الروايات الثلاث الجديدة (الغرفة ١٩، البيت الذي لا يُغلق بابه، رحلة بلا خريطة) مضافة للرف والنصوص."
       },
       {
         "tag": "v2.4",
         "at": "2026-12-10T19:37:20Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.4"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.4",
+        "note": "v2.4: رواية «من كتبنا؟» بقى اسمها «الورقة السوداء» بغلافها الجديد في القرية التراثية. موقّعة بنفس مفتاح الإصدار — تركّب فوق 2.3 من غير مسح."
       },
       {
         "tag": "v2.3",
         "at": "2026-12-04T17:42:51Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.3"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.3",
+        "note": "رابط مكتبة السراج الميت اتبدّل برابط شغال (https://seemoova-source.github.io/siraj-web/). لا تغيير غير كده."
       },
       {
         "tag": "v2.2",
         "at": "2026-12-04T12:20:15Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.2"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.2",
+        "note": "إعادة صورة المؤلف في صفحة عن الكاتب (فقط)"
       },
       {
         "tag": "v2.1",
         "at": "2026-12-04T06:27:51Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.1"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.1",
+        "note": "إزالة الصور الشخصية، الهدهد بشفافية"
       },
       {
         "tag": "v2.0",
         "at": "2026-12-04T02:28:06Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.0"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v2.0",
+        "note": "بحث كامل داخل نصوص كل الفصول، مع إزالة النتائج المكرّرة."
       },
       {
         "tag": "win-v26",
         "at": "2026-12-04T17:47:04Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v26"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v26",
+        "note": "رابط مكتبة السراج الميت اتبدّل برابط شغال. بناء ويندوز v26 (كان v25)."
       },
       {
         "tag": "win-v25",
         "at": "2026-12-04T16:45:50Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v25"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v25",
+        "note": "Windows v25. Folder name inside the archive matches the release. The version v25 shows in the window title and in the About sheet. Assistant voice clips now say ميمون."
       },
       {
         "tag": "win-v23",
         "at": "2026-12-04T15:32:43Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v23"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v23",
+        "note": "Windows: author photo"
       },
       {
         "tag": "win-v22",
         "at": "2026-12-04T06:32:46Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v22"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v22",
+        "note": "بدون صور شخصية، الهدهد بشفافية"
       },
       {
         "tag": "win-v21",
         "at": "2026-12-04T02:24:50Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v21"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/win-v21",
+        "note": "نسخة ويندوز (Electron) مع ميزة البحث داخل نصوص كل الفصول."
       },
       {
         "tag": "v1.9",
         "at": "2026-12-04T00:24:17Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.9"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.9",
+        "note": "بحث داخل نصوص الروايات: بحث كامل داخل 229 فصلاً في 11 رواية، يعمل بدون إنترنت."
       },
       {
         "tag": "v1.8",
         "at": "2026-12-01T20:12:46Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.8"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.8",
+        "note": "ما الجديد: صفحة حول التطبيق الجديدة + استضافة الصوت على GitHub Pages"
       },
       {
         "tag": "v1.7",
         "at": "2026-12-01T20:12:28Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.7"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.7",
+        "note": "ما الجديد: ميمون الهدهد المساعد الجديد"
       },
       {
         "tag": "v1.6",
         "at": "2026-12-01T20:39:17Z",
-        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.6"
+        "url": "https://github.com/seemoova-source/siraj-village/releases/tag/v1.6",
+        "note": "نسخة أندرويد v1.6 من الأرشيف (MediaFire)."
       }
     ],
     "seemoova-source/siraj-web": [
       {
         "tag": "museum-v1.4.3",
         "at": "2026-12-10T19:42:42Z",
-        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.3"
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.3",
+        "note": "v1.4.3: رواية «من كتبنا؟» بقى اسمها «الورقة السوداء» بغلافها الجديد في المتحف. موقّع بنفس مفتاح الإصدار — يتركّب فوق 1.4.2 من غير مسح."
       },
       {
         "tag": "museum-v1.4.2",
         "at": "2026-12-09T16:46:44Z",
-        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.2"
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.2",
+        "note": "إصلاح: زر «مطلع الفصل» كان يشغّل صوت الرواية الأولى لرواية «إثَار» بدل ملفها. النسخة دي بتفتح ملف الصوت الصح لكل رواية (١١ رواية).\n\n- versionCode 7 · versionName 1.4.2\n- نفس شهادة التوقيع بتاعة 1.3/1.4/1.4.1\n- الملفات الصوتية زي ما هي (912 ملف)."
       },
       {
         "tag": "museum-v1.4.1",
         "at": "2026-12-08T16:24:48Z",
-        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.1"
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4.1",
+        "note": "Museum v1.4.1: side statues enlarged to 3.2 m and pulled to x=+/-3.9 so they do not sit in front of the hero statues, preview badge removed (1.4.1). Android APK and Windows build.\n\nAPK: versionCode 6, versionName 1.4.1, signed with the same certificate as 1.3/1.4.\nWindows: same tree as v1.4 with the new index.html."
       },
       {
         "tag": "museum-v1.4",
         "at": "2026-12-07T05:51:10Z",
-        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4"
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.4",
+        "note": "Museum v1.4: king statue at the entrance, nine style statues in the hall, opaque statues, new touch control, version badge. Android APK and Windows build."
       },
       {
         "tag": "museum-v1.3",
         "at": "2026-12-06T11:18:53Z",
-        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.3"
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.3",
+        "note": "Museum v1.3: the ten style statues moved off the walkway to the side of each group, so the visitor walks past them and the hall is walkable from the entrance to the end. No other scene change."
       },
       {
         "tag": "museum-v1.2",
         "at": "2026-12-06T10:54:17Z",
-        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.2"
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.2",
+        "note": "Museum v1.2: ten style statues inside the hall, one at the head of each statue group (style-01 to style-10), fully opaque with a soft floor reflection and a light pool. No other scene change."
       },
       {
         "tag": "museum-v1.1",
         "at": "2026-12-06T05:10:50Z",
-        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.1"
+        "url": "https://github.com/seemoova-source/siraj-web/releases/tag/museum-v1.1",
+        "note": "Museum v1.1: hall walk clamp fix, marble welcome slab, statues out of the stairs, white background cut from one cover image, wall rectangle overlays removed, statue billboard throttled."
       }
     ]
   }

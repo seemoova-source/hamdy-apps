@@ -79,7 +79,7 @@
             if (family(rel.tag) !== f) continue;
             var rv = ver(rel.tag);
             if (!rv) continue;
-            latest = { v: rv, tag: rel.tag, url: rel.url, at: rel.at };
+            latest = { v: rv, tag: rel.tag, url: rel.url, at: rel.at, note: rel.note };
             break;
           }
           if (!latest) return;
@@ -116,6 +116,17 @@
           }
           if (titles && titles.parentNode) titles.insertAdjacentElement('afterend', el);
           else (card.querySelector('.body') || card).appendChild(el);
+
+          if (newest.note && !card.querySelector('.rel-what')) {
+            var d = document.createElement('details');
+            d.className = 'rel-what';
+            var sm = document.createElement('summary');
+            sm.textContent = 'الجديد في ' + newest.tag;
+            var nbody = document.createElement('p');
+            nbody.textContent = newest.note;
+            d.appendChild(sm); d.appendChild(nbody);
+            el.insertAdjacentElement('afterend', d);
+          }
         });
       });
     })

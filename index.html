@@ -230,6 +230,12 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
   @media (max-width:720px){.latest-grid{grid-template-columns:1fr}}
 
   .rel-note{display:block;flex-basis:100%;margin:6px 0 0;font-size:.72rem;color:var(--muted,#8b8272);letter-spacing:.02em}
+.rel-what{display:block;flex-basis:100%;margin:4px 0 0;font-size:.72rem;color:var(--muted,#8b8272)}
+.rel-what>summary{cursor:pointer;color:var(--gold,#d4af37);letter-spacing:.02em;list-style:none}
+.rel-what>summary::-webkit-details-marker{display:none}
+.rel-what>summary::after{content:' ▾';font-size:.7em}
+.rel-what[open]>summary::after{content:' ▴'}
+.rel-what>p{margin:6px 0 0;line-height:1.9;white-space:pre-line;color:var(--muted,#8b8272);font-size:.72rem}
   .rel-note a{color:inherit;text-decoration:underline}
   .rel-new{color:#c9a44c}
   .rel-new a{color:#e9d8a6}

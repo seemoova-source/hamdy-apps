@@ -45,11 +45,20 @@ for (const repo of repos) {
     const rels = list
       .filter((r) => !r.draft && !r.prerelease)
       .slice(0, 15)
-      .map((r) => ({
-        tag: r.tag_name,
-        at: r.published_at,
-        url: `https://github.com/${repo}/releases/tag/${encodeURIComponent(r.tag_name)}`,
-      }));
+      .map((r) => {
+        const note = String(r.body || '')
+          .replace(/\r/g, '')
+          .replace(/[ \t]+/g, ' ')
+          .replace(/\n{3,}/g, '\n\n')
+          .trim()
+          .slice(0, 800);
+        return {
+          tag: r.tag_name,
+          at: r.published_at,
+          url: `https://github.com/${repo}/releases/tag/${encodeURIComponent(r.tag_name)}`,
+          note: note || undefined,
+        };
+      });
     if (!rels.length) { if (prev[repo]) out[repo] = prev[repo]; continue; }
     out[repo] = rels;
     console.log(`  ${repo}: ${rels.map((r) => r.tag).join(', ')}`);
