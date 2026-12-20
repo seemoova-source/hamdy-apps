@@ -24,6 +24,9 @@ if (!repos.length) {
   process.exit(1);
 }
 
+let prev = {};
+try { prev = JSON.parse(fs.readFileSync(OUT, 'utf8')).repos || {}; } catch (e) { /* أول مرة */ }
+
 const out = {};
 for (const repo of repos) {
   try {
@@ -35,6 +38,7 @@ for (const repo of repos) {
     });
     if (!res.ok) {
       console.error(`  ${repo}: HTTP ${res.status}`);
+      if (prev[repo]) { out[repo] = prev[repo]; console.error(`  ${repo}: سيبت آخر نسخة معروفة زي ما هي`); }
       continue;
     }
     const list = await res.json();
@@ -46,11 +50,12 @@ for (const repo of repos) {
         at: r.published_at,
         url: `https://github.com/${repo}/releases/tag/${encodeURIComponent(r.tag_name)}`,
       }));
-    if (!rels.length) continue;
+    if (!rels.length) { if (prev[repo]) out[repo] = prev[repo]; continue; }
     out[repo] = rels;
     console.log(`  ${repo}: ${rels.map((r) => r.tag).join(', ')}`);
   } catch (e) {
     console.error(`  ${repo}: ${e.message}`);
+    if (prev[repo]) { out[repo] = prev[repo]; console.error(`  ${repo}: سيبت آخر نسخة معروفة زي ما هي`); }
   }
 }
 
