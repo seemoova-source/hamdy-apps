@@ -243,6 +243,15 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
   .rel-new-chip{display:inline-block;margin-inline-start:8px;padding:2px 9px;border-radius:999px;
     background:rgba(201,164,76,.18);border:1px solid rgba(201,164,76,.5);color:#f0e2b6;
     font-size:.62rem;letter-spacing:.06em;vertical-align:middle}
+
+/* آخر التحديثات */
+.fresh{max-width:1080px;margin:0 auto 20px;padding:0 18px}
+.fresh h2{margin:0 0 10px;font-size:.74rem;font-weight:400;letter-spacing:.26em;color:var(--dim)}
+.fresh ul{list-style:none;margin:0;padding:0 0 6px;display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.fresh ul::-webkit-scrollbar{display:none}
+.fresh li{flex:0 0 auto;font-size:.8rem;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:rgba(212,175,55,.05);white-space:nowrap}
+.fresh li b{color:var(--gold2);font-weight:400}
+.fresh li i{font-style:normal;opacity:.7;font-size:.92em}
 </style>
 </head>
 <body>
@@ -261,6 +270,11 @@ footer .sig{color:var(--gold2);font-size:15px;letter-spacing:.4px}
     </div>
     <div class="helpbar"><a class="helpjump" href="#install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v13"/><path d="M6 11l6 6 6-6"/><path d="M5 20h14"/></svg><span>محتاج مساعدة في التركيب؟</span></a></div>
   </header>
+
+  <section class="fresh" id="fresh" hidden aria-labelledby="fresh-h">
+    <h2 id="fresh-h">آخر التحديثات</h2>
+    <ul id="fresh-list"></ul>
+  </section>
 
   <main class="grid">
     <article class="card" data-tags="android windows" data-name="مكتبة السراج">

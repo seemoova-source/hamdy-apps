@@ -137,6 +137,39 @@
           }
         });
       });
+      renderFresh(data);
     })
     .catch(function () {});
+
+  /* آخر التحديثات: أحدث إصدار لكل برنامج، الأحدث الأول */
+  function renderFresh(data) {
+    var box = document.getElementById('fresh-list');
+    var wrapEl = document.getElementById('fresh');
+    if (!box || !wrapEl) return;
+    var items = [];
+    Object.keys(byRepo).forEach(function (repo) {
+      var list = data.repos[repo] || [];
+      var best = null;
+      list.forEach(function (r) {
+        var t = new Date(r.at || 0).getTime();
+        if (!best || t > best.t) best = { t: t, tag: r.tag, url: r.url, at: r.at };
+      });
+      if (!best) return;
+      var card = byRepo[repo].cards[0];
+      var name = (card && card.getAttribute('data-name')) || (card && card.querySelector('h2') ? card.querySelector('h2').textContent : repo);
+      items.push({ name: name, tag: best.tag, url: best.url, at: best.at, t: best.t });
+    });
+    items.sort(function (a, b) { return b.t - a.t; });
+    items = items.slice(0, 4);
+    if (!items.length) return;
+    box.innerHTML = items.map(function (it) {
+      var v = ver(it.tag);
+      var short = v ? v.join('.') : it.tag;
+      var d = new Date(it.at);
+      var ds = isNaN(d.getTime()) ? '' : arNum(d.getUTCDate()) + ' ' + AR_MONTHS[d.getUTCMonth()];
+      return '<li><a href="' + safe(it.url) + '" rel="noopener"><b>' + safe(it.name) + '</b> ' +
+        '<bdi dir="ltr">' + safe(short) + '</bdi> <i>' + ds + '</i></a></li>';
+    }).join('');
+    wrapEl.hidden = false;
+  }
 })();
