@@ -9,6 +9,14 @@
   function arNum(n) {
     return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
   }
+  /* أرقام الإصدارات تفضل لاتينية زي الـtag بالحرف: «١٫٧٩٢» تبقى 1.7.92.
+     بنلمس بس الأرقام الموصولة بنقطة/فاصلة عشرية، مش أي رقم في الكلام. */
+  function fixVer(s) {
+    return String(s == null ? '' : s).replace(/[٠-٩]+(?:[.\u066B][٠-٩]+)+/g, function (m) {
+      return m.replace(/[٠-٩]/g, function (d) { return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)); })
+        .replace(/\u066B/g, '.');
+    });
+  }
   function arDate(iso) {
     var d = new Date(iso);
     if (isNaN(d.getTime())) return '';
@@ -123,7 +131,7 @@
             var sm = document.createElement('summary');
             sm.textContent = 'الجديد في ' + newest.tag;
             var nbody = document.createElement('p');
-            nbody.textContent = newest.note;
+            nbody.textContent = fixVer(newest.note);
             d.appendChild(sm); d.appendChild(nbody);
             el.insertAdjacentElement('afterend', d);
           }

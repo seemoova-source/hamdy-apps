@@ -46,17 +46,30 @@ for (const repo of repos) {
       .filter((r) => !r.draft && !r.prerelease)
       .slice(0, 15)
       .map((r) => {
-        const note = String(r.body || '')
+        /* أرقام الإصدارات لازم تفضل لاتينية زي الـtag: «١٫٧٩٢» تتحول 1.7.92
+           (بس الأرقام الموصولة بنقطة — مش أي رقم في الكلام). */
+        const fixVer = (t) => String(t || '').replace(/[٠-٩]+(?:[.\u066B][٠-٩]+)+/g, (m) =>
+          m.replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/\u066B/g, '.'));
+        const note = fixVer(String(r.body || ''))
           .replace(/\r/g, '')
           .replace(/[ \t]+/g, ' ')
           .replace(/\n{3,}/g, '\n\n')
           .trim()
           .slice(0, 800);
+        /* لو رقم الإصدار في نص الإصدار اتكتب بفواصل غلط (1.792 بدل 1.7.92)
+           بنصلحه من الـtag نفسه — بس لو الأرقام هي هي. */
+        const tagVer = (String(r.tag_name || '').match(/(\d+(?:\.\d+)+)/) || [])[1];
+        let noteFixed = note;
+        if (tagVer) {
+          const digits = tagVer.replace(/\./g, '');
+          noteFixed = note.replace(/(?<![\d.])(\d+(?:\.\d+)+)(?![\d.])/g, (m) =>
+            m.replace(/\./g, '') === digits ? tagVer : m);
+        }
         return {
           tag: r.tag_name,
           at: r.published_at,
           url: `https://github.com/${repo}/releases/tag/${encodeURIComponent(r.tag_name)}`,
-          note: note || undefined,
+          note: noteFixed || undefined,
         };
       });
     if (!rels.length) { if (prev[repo]) out[repo] = prev[repo]; continue; }
